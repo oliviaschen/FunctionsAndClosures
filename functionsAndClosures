@@ -1,0 +1,52 @@
+import UIKit
+
+//FUNCTIONS LESSON
+//Function gives directions to the person walking my dog
+func walkDog(numOfDogs : Int) {
+    print("Put on the leash")
+    print("Pack treats for \(numOfDogs)!!")
+}
+
+walkDog(numOfDogs : 1)
+walkDog(numOfDogs: 4)
+walkDog(numOfDogs: 5)
+
+//Hello basic steps
+func sayHello() {
+    print("Make eye contact")
+    print("Smile")
+    print("say, Hi!!")
+}
+
+//Goodbye basic steps
+func sayGoodbye() {
+    print("Recap convo")
+    print("Ask a question")
+    print("Thank you and good bye")
+}
+
+sayGoodbye()
+sayHello()
+
+func addition(num : Int) {
+    print("\(num) + 5 = \(num + 5)")
+}
+
+addition(num : 4)
+
+func addition1(num1 : Int, num2 : Int) {
+    print("\(num1) + \(num2) = \(num1 + num2)")
+}
+
+addition1(num1 : 2, num2 : 4)
+
+func multiply(num1 : Int, num2 : Int, num3 : Int) {
+    print("(\(num1) + \(num2)) * \(num3) = \((num1 + num2) * num3) ")
+}
+
+multiply(num1 : 2, num2 : 3, num3 : 5)
+
+let names = ["Chloe", "Sophia", "Janice", "Haylie"]
+let backward = {(s1: String, s2: String) -> Bool in return s1 > s2}
+print(names.sorted(by : backward))
+
